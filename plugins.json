@@ -1,0 +1,499 @@
+{
+ "name": "悦听·洛雪音源（自建同步）",
+ "updatedAt": "2026-12-26T14:28:31.633220Z",
+ "upstream": "https://github.com/tfappstore/lx-music-source",
+ "total": 23,
+ "usable": 23,
+ "sources": [
+  {
+   "name": "aya `https://t.me/aya_app_tool`",
+   "version": "v1.0.2",
+   "id": "aya",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js"
+   ],
+   "sha256": "a72f8a06e6aedc5ec822ed3152deb15809408849c8089f559d24984d966deab9",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg",
+    "qs"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/aya.js"
+  },
+  {
+   "name": "豆包定制[聚合音源]",
+   "version": "11.11 接口满编版",
+   "id": "doubao",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js"
+   ],
+   "sha256": "c630fa29c6f7f1b7edd6b7a17b0e122cae475161d1e055d5082a8a250197f1c2",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/doubao.js"
+  },
+  {
+   "name": "非常刀",
+   "version": "v5",
+   "id": "feichangdao",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/feichangdao/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/feichangdao/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/feichangdao/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/feichangdao/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/feichangdao/latest.js"
+   ],
+   "sha256": "49486cab064e64d5ad63723e670c44ee55eadadcc790ccf493351fbde64284d7",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg",
+    "qs"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/feichangdao.js"
+  },
+  {
+   "name": "gdstudio音乐源",
+   "version": "1.0.1",
+   "id": "gdstudio",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/gdstudio/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/gdstudio/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/gdstudio/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/gdstudio/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/gdstudio/latest.js"
+   ],
+   "sha256": "05631b29ff18a4b8688b4464abf0f38952474cd4d8d6c4149c365b0190c7fd28",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/gdstudio.js"
+  },
+  {
+   "name": "Hei Music聚合源",
+   "version": "v2.2.2-261031-fix",
+   "id": "heimusic",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/heimusic/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/heimusic/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/heimusic/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/heimusic/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/heimusic/latest.js"
+   ],
+   "sha256": "cd87938c782444dbb238d21b1f3f1a88a59c16e2905d3ed41e8a65c49dc77b62",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/heimusic.js"
+  },
+  {
+   "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ",
+   "version": "260925",
+   "id": "helloworld",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js"
+   ],
+   "sha256": "12d7a289647b4f4ff8b94d4b27d06a55b7ca9b9be6ac89c602cac2052eced723",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/helloworld.js"
+  },
+  {
+   "name": "杰翔聚合音源",
+   "version": "2.3.0",
+   "id": "jiexiang",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/jiexiang/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/jiexiang/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/jiexiang/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/jiexiang/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/jiexiang/latest.js"
+   ],
+   "sha256": "46a151119f72e2b04e7fa1a42baf2208f82be5d94c0c1b580eab5b23e754149d",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/jiexiang.js"
+  },
+  {
+   "name": "K×H测试",
+   "version": "1.7.17",
+   "id": "kxh",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/kxh/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/kxh/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/kxh/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/kxh/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/kxh/latest.js"
+   ],
+   "sha256": "5c0fd239110e4835533d7f289ad895cae2ded3917af501db0650f08f592265ea",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/kxh.js"
+  },
+  {
+   "name": "墨澜聚合音源",
+   "version": "2.3.0",
+   "id": "molan",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/molan/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/molan/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/molan/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/molan/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/molan/latest.js"
+   ],
+   "sha256": "9667af5501684e6948d8a24d20269cc90af6aa0fc196f2e6b8534f82ef053dd2",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/molan.js"
+  },
+  {
+   "name": "念心音源",
+   "version": "1.0.1",
+   "id": "nianxin",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js"
+   ],
+   "sha256": "6ee20a7ef492bc9be52ef71fbeae7f623b6bd023f333a16df0ac5cc10722c7a1",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/nianxin.js"
+  },
+  {
+   "name": "轻量音源（四平台多源并行）",
+   "version": "2.1.0",
+   "id": "qingliang",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/qingliang/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/qingliang/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/qingliang/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/qingliang/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/qingliang/latest.js"
+   ],
+   "sha256": "f5d589c4ebe583800b25fe12e35dfd4f807f1758bfbea83054df4b9a4f95aa29",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/qingliang.js"
+  },
+  {
+   "name": "全豆要[聚合音源]",
+   "version": "9.7 修复优化版",
+   "id": "quandouyao",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js"
+   ],
+   "sha256": "ee8470a3752be598b1215209b6f4ffd7fd53af67d54a8b458cebe110e5610911",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/quandouyao.js"
+  },
+  {
+   "name": "星澜聚合音源 (StellarWave)",
+   "version": "v3.2.0",
+   "id": "stellarwave",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/stellarwave/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/stellarwave/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/stellarwave/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/stellarwave/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/stellarwave/latest.js"
+   ],
+   "sha256": "a1c565851dea2e4209a2695a4e5af27f6425121aea3510510d3cc70c317b7c34",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/stellarwave.js"
+  },
+  {
+   "name": "西瓜聚合源",
+   "version": "v1.40",
+   "id": "xigua",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xigua/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xigua/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xigua/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xigua/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xigua/latest.js"
+   ],
+   "sha256": "d38afb4498fa72c6c34e98891bf3d454a01d2683d4a7e5144602f8298308948d",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/xigua.js"
+  },
+  {
+   "name": "星海音乐源",
+   "version": "v3.2.23",
+   "id": "xinghai",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xinghai/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xinghai/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xinghai/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xinghai/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/xinghai/latest.js"
+   ],
+   "sha256": "32354bd9c539e15c96cf3c3bbeff862ea446b17097eb40730ed0a14b3f400cee",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg",
+    "qs"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/xinghai.js"
+  },
+  {
+   "name": "lx-玉宁熙-Pro",
+   "version": "v1.2.2",
+   "id": "yuningxi",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/yuningxi/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/yuningxi/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/yuningxi/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/yuningxi/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/yuningxi/latest.js"
+   ],
+   "sha256": "9ddcc32f55ba1981166f16bf55c03c43165b098932208a5fb4c9c64192650f0c",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg",
+    "qs"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/yuningxi.js"
+  },
+  {
+   "name": "lx-animemusic",
+   "version": "3.0.1",
+   "id": "animemusic",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/animemusic/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/animemusic/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/animemusic/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/animemusic/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/animemusic/latest.js"
+   ],
+   "sha256": "cb26455f3d08be3d9fa034740a8d4bf186caf6c4200493c096026a6e2c3d0fa8",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/animemusic.js"
+  },
+  {
+   "name": "安妮独家音源 v7 洛雪版（QQ 修复）",
+   "version": "7.0.1",
+   "id": "anni",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/anni/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/anni/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/anni/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/anni/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/anni/latest.js"
+   ],
+   "sha256": "5618cfd2fadae256519e156c391223fc339fba6683b2c56ee34d64fb9b21f3a9",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/anni.js"
+  },
+  {
+   "name": "收集の聚合接口(LX版)",
+   "version": "1.0.0-beta",
+   "id": "shouji",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/shouji/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/shouji/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/shouji/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/shouji/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/shouji/latest.js"
+   ],
+   "sha256": "cd4b68b133ef8de80a75ac6f9c5d9c80b383e1fe3c364f4366553d18ca9418a5",
+   "platforms": [
+    "kw",
+    "tx",
+    "wy"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/shouji.js"
+  },
+  {
+   "name": "稳定版音源 v1.0.3",
+   "version": "1.0.3",
+   "id": "wendingban",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js"
+   ],
+   "sha256": "5e5f39c1a51b6c005104f382b22cd0a3e0af2ba30c7003e4fd03bfcf9f6a088a",
+   "platforms": [
+    "kw",
+    "tx",
+    "wy"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/wendingban.js"
+  },
+  {
+   "name": "统一音乐源",
+   "version": "1.0.0",
+   "id": "tongyi",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/tongyi/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/tongyi/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/tongyi/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/tongyi/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/tongyi/latest.js"
+   ],
+   "sha256": "a18bdd58fd3f5e26d00c8c18d7b0825367f54a1c01bb8f8321ac7f5d374f1a7c",
+   "platforms": [
+    "kw",
+    "wy"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/tongyi.js"
+  },
+  {
+   "name": "fish_music",
+   "version": "1.10.0",
+   "id": "fish",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js"
+   ],
+   "sha256": "33c2a263934bf915f091f5c8d0ec5439e3a40b6274727f41f76bb5b806ec271b",
+   "platforms": [],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/fish.js"
+  },
+  {
+   "name": "独家音源",
+   "version": "9",
+   "id": "lx",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js"
+   ],
+   "sha256": "b20e5d4edaa6f3d3598aca724e179043b40ce287605c8f22f6056061b9ddd266",
+   "platforms": [],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/lx.js"
+  }
+ ],
+ "broken": []
+}
