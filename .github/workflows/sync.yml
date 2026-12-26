@@ -1,0 +1,97 @@
+name: sync-lx-sources
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 拉取上游音源并生成清单
+        env:
+          MY_REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, hashlib, subprocess, urllib.request, datetime
+
+          UP = "tfappstore/lx-music-source"
+          RAW = f"https://raw.githubusercontent.com/{UP}/main"
+          MIRRORS = ["https://ghproxy.net", "https://gh.llkk.cc", "https://github.moeyy.xyz", "https://ghproxy.cn"]
+          MY = os.environ.get("MY_REPO", "")
+
+          def get(url):
+              for _ in range(3):
+                  try:
+                      req = urllib.request.Request(url, headers={"User-Agent": "yueting-sync/1.0"})
+                      with urllib.request.urlopen(req, timeout=30) as r:
+                          return r.read()
+                  except Exception:
+                      pass
+              return None
+
+          readme = get(f"{RAW}/README.md")
+          if not readme:
+              raise SystemExit("拉不到上游 README")
+          ids = sorted(set(re.findall(rf"{UP}/main/([A-Za-z0-9_-]+)/latest\.js", readme.decode("utf8", "ignore"))))
+          if not ids:
+              raise SystemExit("README 里没解析到音源 id")
+
+          os.makedirs("sources", exist_ok=True)
+          good, bad = [], []
+          for i in ids:
+              raw = get(f"{RAW}/{i}/latest.js")
+              if not raw:
+                  bad.append({"id": i, "status": "拉取失败"}); continue
+              text = raw.decode("utf8", "ignore")
+              open(f"sources/{i}.js", "w", encoding="utf8").write(text)
+              open(f"/tmp/{i}.js", "w", encoding="utf8").write(text)
+              chk = subprocess.run(["node", "--check", f"/tmp/{i}.js"], capture_output=True)
+              m = re.search(r"@name\s+(.+)", text)
+              v = re.search(r"@version\s+(.+)", text)
+              plats = [p for p in ["kw", "kg", "tx", "wy", "mg", "qs"] if re.search(rf"[\"']?{p}[\"']?\s*:", text)]
+              if chk.returncode != 0:
+                  bad.append({"id": i, "status": "语法异常"}); continue
+              item = {
+                  "name": (m.group(1).strip() if m else i),
+                  "version": (v.group(1).strip() if v else ""),
+                  "id": i, "type": "lx",
+                  "url": f"{RAW}/{i}/latest.js",
+                  "mirror": f"{MIRRORS[0]}/{RAW}/{i}/latest.js",
+                  "mirrors": [f"{x}/{RAW}/{i}/latest.js" for x in MIRRORS[1:]],
+                  "sha256": hashlib.sha256(raw).hexdigest(),
+                  "platforms": plats,
+              }
+              if MY:
+                  item["jsdelivr"] = f"https://cdn.jsdelivr.net/gh/{MY}@main/sources/{i}.js"
+              good.append(item)
+
+          good.sort(key=lambda x: -len([p for p in x["platforms"] if p in ("kw", "kg", "tx", "wy", "mg")]))
+          doc = {
+              "name": "悦听·洛雪音源（自建同步）",
+              "updatedAt": datetime.datetime.utcnow().isoformat() + "Z",
+              "upstream": f"https://github.com/{UP}",
+              "total": len(ids), "usable": len(good),
+              "sources": good, "broken": bad,
+          }
+          json.dump(doc, open("plugins.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
+          print(f"完成：上游 {len(ids)} 条，可用 {len(good)} 条，坏源 {len(bad)} 条")
+          PY
+
+      - name: 有变化就提交
+        run: |
+          git config user.name "source-sync-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add plugins.json sources/
+          if git diff --cached --quiet; then
+            echo "本次无变化"
+          else
+            git commit -m "chore: 同步洛雪音源 $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
