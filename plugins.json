@@ -1,9 +1,9 @@
 {
  "name": "悦听·洛雪音源（自建同步）",
- "updatedAt": "2026-12-27T06:45:59.842568Z",
+ "updatedAt": "2026-12-27T07:48:32.989854Z",
  "upstream": "https://github.com/tfappstore/lx-music-source",
  "total": 23,
- "usable": 23,
+ "usable": 21,
  "sources": [
   {
    "name": "aya `https://t.me/aya_app_tool`",
@@ -424,26 +424,6 @@
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/shouji.js"
   },
   {
-   "name": "稳定版音源 v1.0.3",
-   "version": "1.0.3",
-   "id": "wendingban",
-   "type": "lx",
-   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js",
-   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js",
-   "mirrors": [
-    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js",
-    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js",
-    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/wendingban/latest.js"
-   ],
-   "sha256": "5e5f39c1a51b6c005104f382b22cd0a3e0af2ba30c7003e4fd03bfcf9f6a088a",
-   "platforms": [
-    "kw",
-    "tx",
-    "wy"
-   ],
-   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/wendingban.js"
-  },
-  {
    "name": "统一音乐源",
    "version": "1.0.0",
    "id": "tongyi",
@@ -463,22 +443,6 @@
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/tongyi.js"
   },
   {
-   "name": "fish_music",
-   "version": "1.10.0",
-   "id": "fish",
-   "type": "lx",
-   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
-   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
-   "mirrors": [
-    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
-    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
-    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js"
-   ],
-   "sha256": "33c2a263934bf915f091f5c8d0ec5439e3a40b6274727f41f76bb5b806ec271b",
-   "platforms": [],
-   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/fish.js"
-  },
-  {
    "name": "独家音源",
    "version": "9",
    "id": "lx",
@@ -495,5 +459,14 @@
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/lx.js"
   }
  ],
- "broken": []
+ "broken": [
+  {
+   "id": "fish",
+   "status": "拉取失败"
+  },
+  {
+   "id": "wendingban",
+   "status": "拉取失败"
+  }
+ ]
 }
