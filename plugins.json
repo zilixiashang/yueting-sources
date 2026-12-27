@@ -1,10 +1,33 @@
 {
  "name": "悦听·洛雪音源（自建同步）",
- "updatedAt": "2026-12-27T11:34:40.836674Z",
+ "updatedAt": "2026-12-27T12:41:52.932548Z",
  "upstream": "https://github.com/tfappstore/lx-music-source",
  "total": 23,
- "usable": 20,
+ "usable": 23,
  "sources": [
+  {
+   "name": "aya `https://t.me/aya_app_tool`",
+   "version": "v1.0.2",
+   "id": "aya",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js"
+   ],
+   "sha256": "a72f8a06e6aedc5ec822ed3152deb15809408849c8089f559d24984d966deab9",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg",
+    "qs"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/aya.js"
+  },
   {
    "name": "豆包定制[聚合音源]",
    "version": "11.11 接口满编版",
@@ -93,6 +116,28 @@
     "mg"
    ],
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/heimusic.js"
+  },
+  {
+   "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ",
+   "version": "260925",
+   "id": "helloworld",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js"
+   ],
+   "sha256": "12d7a289647b4f4ff8b94d4b27d06a55b7ca9b9be6ac89c602cac2052eced723",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/helloworld.js"
   },
   {
    "name": "杰翔聚合音源",
@@ -418,6 +463,22 @@
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/tongyi.js"
   },
   {
+   "name": "fish_music",
+   "version": "1.10.0",
+   "id": "fish",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js"
+   ],
+   "sha256": "33c2a263934bf915f091f5c8d0ec5439e3a40b6274727f41f76bb5b806ec271b",
+   "platforms": [],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/fish.js"
+  },
+  {
    "name": "独家音源",
    "version": "9",
    "id": "lx",
@@ -434,18 +495,5 @@
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/lx.js"
   }
  ],
- "broken": [
-  {
-   "id": "aya",
-   "status": "拉取失败"
-  },
-  {
-   "id": "fish",
-   "status": "拉取失败"
-  },
-  {
-   "id": "helloworld",
-   "status": "拉取失败"
-  }
- ]
+ "broken": []
 }
