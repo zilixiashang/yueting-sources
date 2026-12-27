@@ -1,9 +1,9 @@
 {
  "name": "悦听·洛雪音源（自建同步）",
- "updatedAt": "2026-12-27T09:33:03.586168Z",
+ "updatedAt": "2026-12-27T10:29:31.077666Z",
  "upstream": "https://github.com/tfappstore/lx-music-source",
  "total": 23,
- "usable": 23,
+ "usable": 20,
  "sources": [
   {
    "name": "aya `https://t.me/aya_app_tool`",
@@ -27,28 +27,6 @@
     "qs"
    ],
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/aya.js"
-  },
-  {
-   "name": "豆包定制[聚合音源]",
-   "version": "11.11 接口满编版",
-   "id": "doubao",
-   "type": "lx",
-   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js",
-   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js",
-   "mirrors": [
-    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js",
-    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js",
-    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js"
-   ],
-   "sha256": "c630fa29c6f7f1b7edd6b7a17b0e122cae475161d1e055d5082a8a250197f1c2",
-   "platforms": [
-    "kw",
-    "kg",
-    "tx",
-    "wy",
-    "mg"
-   ],
-   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/doubao.js"
   },
   {
    "name": "非常刀",
@@ -204,28 +182,6 @@
     "mg"
    ],
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/molan.js"
-  },
-  {
-   "name": "念心音源",
-   "version": "1.0.1",
-   "id": "nianxin",
-   "type": "lx",
-   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js",
-   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js",
-   "mirrors": [
-    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js",
-    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js",
-    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js"
-   ],
-   "sha256": "6ee20a7ef492bc9be52ef71fbeae7f623b6bd023f333a16df0ac5cc10722c7a1",
-   "platforms": [
-    "kw",
-    "kg",
-    "tx",
-    "wy",
-    "mg"
-   ],
-   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/nianxin.js"
   },
   {
    "name": "轻量音源（四平台多源并行）",
@@ -477,23 +433,20 @@
    "sha256": "33c2a263934bf915f091f5c8d0ec5439e3a40b6274727f41f76bb5b806ec271b",
    "platforms": [],
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/fish.js"
-  },
-  {
-   "name": "独家音源",
-   "version": "9",
-   "id": "lx",
-   "type": "lx",
-   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js",
-   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js",
-   "mirrors": [
-    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js",
-    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js",
-    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js"
-   ],
-   "sha256": "b20e5d4edaa6f3d3598aca724e179043b40ce287605c8f22f6056061b9ddd266",
-   "platforms": [],
-   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/lx.js"
   }
  ],
- "broken": []
+ "broken": [
+  {
+   "id": "doubao",
+   "status": "拉取失败"
+  },
+  {
+   "id": "lx",
+   "status": "拉取失败"
+  },
+  {
+   "id": "nianxin",
+   "status": "拉取失败"
+  }
+ ]
 }
