@@ -1,32 +1,31 @@
 {
  "name": "悦听·洛雪音源（自建同步）",
- "updatedAt": "2026-12-27T10:29:31.077666Z",
+ "updatedAt": "2026-12-27T11:34:40.836674Z",
  "upstream": "https://github.com/tfappstore/lx-music-source",
  "total": 23,
  "usable": 20,
  "sources": [
   {
-   "name": "aya `https://t.me/aya_app_tool`",
-   "version": "v1.0.2",
-   "id": "aya",
+   "name": "豆包定制[聚合音源]",
+   "version": "11.11 接口满编版",
+   "id": "doubao",
    "type": "lx",
-   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js",
-   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js",
    "mirrors": [
-    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js",
-    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js",
-    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/aya/latest.js"
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/doubao/latest.js"
    ],
-   "sha256": "a72f8a06e6aedc5ec822ed3152deb15809408849c8089f559d24984d966deab9",
+   "sha256": "c630fa29c6f7f1b7edd6b7a17b0e122cae475161d1e055d5082a8a250197f1c2",
    "platforms": [
     "kw",
     "kg",
     "tx",
     "wy",
-    "mg",
-    "qs"
+    "mg"
    ],
-   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/aya.js"
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/doubao.js"
   },
   {
    "name": "非常刀",
@@ -96,28 +95,6 @@
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/heimusic.js"
   },
   {
-   "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ",
-   "version": "260925",
-   "id": "helloworld",
-   "type": "lx",
-   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js",
-   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js",
-   "mirrors": [
-    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js",
-    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js",
-    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/helloworld/latest.js"
-   ],
-   "sha256": "12d7a289647b4f4ff8b94d4b27d06a55b7ca9b9be6ac89c602cac2052eced723",
-   "platforms": [
-    "kw",
-    "kg",
-    "tx",
-    "wy",
-    "mg"
-   ],
-   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/helloworld.js"
-  },
-  {
    "name": "杰翔聚合音源",
    "version": "2.3.0",
    "id": "jiexiang",
@@ -182,6 +159,28 @@
     "mg"
    ],
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/molan.js"
+  },
+  {
+   "name": "念心音源",
+   "version": "1.0.1",
+   "id": "nianxin",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/nianxin/latest.js"
+   ],
+   "sha256": "6ee20a7ef492bc9be52ef71fbeae7f623b6bd023f333a16df0ac5cc10722c7a1",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/nianxin.js"
   },
   {
    "name": "轻量音源（四平台多源并行）",
@@ -419,33 +418,33 @@
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/tongyi.js"
   },
   {
-   "name": "fish_music",
-   "version": "1.10.0",
-   "id": "fish",
+   "name": "独家音源",
+   "version": "9",
+   "id": "lx",
    "type": "lx",
-   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
-   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js",
    "mirrors": [
-    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
-    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
-    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js"
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/lx/latest.js"
    ],
-   "sha256": "33c2a263934bf915f091f5c8d0ec5439e3a40b6274727f41f76bb5b806ec271b",
+   "sha256": "b20e5d4edaa6f3d3598aca724e179043b40ce287605c8f22f6056061b9ddd266",
    "platforms": [],
-   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/fish.js"
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/lx.js"
   }
  ],
  "broken": [
   {
-   "id": "doubao",
+   "id": "aya",
    "status": "拉取失败"
   },
   {
-   "id": "lx",
+   "id": "fish",
    "status": "拉取失败"
   },
   {
-   "id": "nianxin",
+   "id": "helloworld",
    "status": "拉取失败"
   }
  ]
