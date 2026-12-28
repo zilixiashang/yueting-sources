@@ -1,9 +1,9 @@
 {
  "name": "悦听·洛雪音源（自建同步）",
- "updatedAt": "2026-12-28T09:55:53.975478Z",
+ "updatedAt": "2026-12-28T10:50:26.009235Z",
  "upstream": "https://github.com/tfappstore/lx-music-source",
  "total": 23,
- "usable": 21,
+ "usable": 23,
  "sources": [
   {
    "name": "aya `https://t.me/aya_app_tool`",
@@ -250,6 +250,28 @@
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/qingliang.js"
   },
   {
+   "name": "全豆要[聚合音源]",
+   "version": "9.7 修复优化版",
+   "id": "quandouyao",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/quandouyao/latest.js"
+   ],
+   "sha256": "ee8470a3752be598b1215209b6f4ffd7fd53af67d54a8b458cebe110e5610911",
+   "platforms": [
+    "kw",
+    "kg",
+    "tx",
+    "wy",
+    "mg"
+   ],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/quandouyao.js"
+  },
+  {
    "name": "星澜聚合音源 (StellarWave)",
    "version": "v3.2.0",
    "id": "stellarwave",
@@ -441,6 +463,22 @@
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/tongyi.js"
   },
   {
+   "name": "fish_music",
+   "version": "1.10.0",
+   "id": "fish",
+   "type": "lx",
+   "url": "https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+   "mirror": "https://ghproxy.net/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+   "mirrors": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+    "https://github.moeyy.xyz/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js",
+    "https://ghproxy.cn/https://raw.githubusercontent.com/tfappstore/lx-music-source/main/fish/latest.js"
+   ],
+   "sha256": "33c2a263934bf915f091f5c8d0ec5439e3a40b6274727f41f76bb5b806ec271b",
+   "platforms": [],
+   "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/fish.js"
+  },
+  {
    "name": "独家音源",
    "version": "9",
    "id": "lx",
@@ -457,14 +495,5 @@
    "jsdelivr": "https://cdn.jsdelivr.net/gh/zilixiashang/yueting-sources@main/sources/lx.js"
   }
  ],
- "broken": [
-  {
-   "id": "fish",
-   "status": "拉取失败"
-  },
-  {
-   "id": "quandouyao",
-   "status": "拉取失败"
-  }
- ]
+ "broken": []
 }
